@@ -1,0 +1,10 @@
+{
+  "description": "A private AI assistant for college faculty and HODs to manage email, documents, tasks, and daily priorities in one streamlined workspace.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
