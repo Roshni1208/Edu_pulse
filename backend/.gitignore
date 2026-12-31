@@ -1,0 +1,16 @@
+credentials.json
+token.json
+.env# Google credentials
+credentials.json
+token.json
+
+# Environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
